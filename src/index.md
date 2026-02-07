@@ -3,6 +3,8 @@ layout: base.njk
 title: Welcome
 ---
 
+{% include "next_meeting.njk" %}
+
 ## Welcome to the Aksarben Amateur Radio Club (AARC) fan site
 
 This site is a supplement to [Ak-Sar-Ben Amateur Radio Club](https://www.aksarbenarc.org/home) official website.

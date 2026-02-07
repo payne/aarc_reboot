@@ -4,11 +4,9 @@ title: Meetings
 permalink: /meetings/
 ---
 
-### Upcoming Meetings
+{% include "next_meeting.njk" %}
 
-#### February 2026
-**Topic**: Heremes Lite as a primary transceiver 
-**Presenter**: Mark W5TSU
+### Upcoming Meetings
 
 #### March 2026
 **Topic**: TBD
