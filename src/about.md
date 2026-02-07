@@ -35,3 +35,8 @@ permalink: /about/
 |------|------|-----------|
 {% for m in committees.repeaterCommittee %}| {{ m.role }} | {{ m.name }} | [{{ m.callsign }}](https://qrz.com/db/{{ m.callsign | downcase }}) |
 {% endfor %}
+
+
+### Club Bylaws
+
+AARC goverening document is <a href="/assets/2013_AARC_ByLaws.pdf" target="_blank" rel="noopener noreferrer">2013_AARC_ByLaws.pdf</a>

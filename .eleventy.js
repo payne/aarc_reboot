@@ -8,6 +8,8 @@ module.exports = function(eleventyConfig) {
   // Copy data files to output
   eleventyConfig.addPassthroughCopy("src/_data");
 
+  eleventyConfig.addPassthroughCopy("src/assets");
+
   return {
     dir: {
       input: "src",
