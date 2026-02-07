@@ -75,3 +75,18 @@ Builds cleanly. Two tables were added to the bottom of the about page:
 
 ---
 
+# Session Started [2026-02-07 10:54:35]
+
+Session ID: `04cbe3b7...`
+
+---
+
+## Claude [2026-02-07 10:55:23]
+
+Done. I added inline CSS to the `<ul>` and each `<li>` to remove the default vertical spacing:
+
+- **`<ul>`**: `margin: 0` removes top/bottom margin, `padding-left: 1.5em` keeps the indent reasonable
+- **`<li>`**: `margin: 0; padding: 0` removes the spacing between each bullet item
+
+---
+
