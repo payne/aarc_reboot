@@ -40,3 +40,8 @@ permalink: /about/
 ### Club Bylaws
 
 AARC goverening document is <a href="/assets/2013_AARC_ByLaws.pdf" target="_blank" rel="noopener noreferrer">2013_AARC_ByLaws.pdf</a>
+
+### Site's Source Code
+
+[GitHub.com/payne/aarc_reboot](https://github.com/payne/aarc_reboot) has the source code for this site.  Pull requests are welcome.
+
