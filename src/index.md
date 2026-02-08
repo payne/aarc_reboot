@@ -19,6 +19,7 @@ This site is a supplement to [Ak-Sar-Ben Amateur Radio Club](https://www.aksarbe
 
 ### Quick Links
 
+- Read the latest on our [Blog](/blog/)
 - Check out our [Meetings](/meetings/) page for upcoming meeting schedules
 - Learn more [About Us](/about/) about this fan site
 - Find local [Ham-Fests](/hamfests/) and events

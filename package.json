@@ -6,10 +6,15 @@
     "start": "eleventy --serve",
     "build": "eleventy"
   },
-  "keywords": ["11ty", "eleventy", "static-site"],
+  "keywords": [
+    "11ty",
+    "eleventy",
+    "static-site"
+  ],
   "author": "",
   "license": "MIT",
   "devDependencies": {
-    "@11ty/eleventy": "^2.0.1"
+    "@11ty/eleventy": "^2.0.1",
+    "@11ty/eleventy-plugin-rss": "^1.2.0"
   }
 }

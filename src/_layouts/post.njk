@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{ title }} - AARC Blog</title>
+  <link rel="stylesheet" href="/css/style.css">
+  <link rel="alternate" type="application/atom+xml" title="AARC Blog Feed" href="/feed.xml">
+</head>
+<body>
+  <div class="container">
+    <!-- Hamburger Button -->
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+      <span id="theme-icon">🌙</span>
+    </button>
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h2>AARC Menu</h2>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/meetings/">Meetings</a></li>
+        <li><a href="/about/">About Us</a></li>
+        <li><a href="/hamfests/">Area Ham-Fests</a></li>
+        <li><a href="/nets/">Area NETs</a></li>
+        <li><a href="/repeaters/">Area Repeaters</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+      </ul>
+    </nav>
+
+    <!-- Overlay for mobile -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="page-header">
+        <h1>{{ title }}</h1>
+      </header>
+      <div class="content">
+        <div class="post-meta">
+          <time class="post-date" datetime="{{ date | dateToRfc3339 }}">{{ date | dateFormat }}</time>
+          {% if author %}
+            <span class="post-author">by {{ author }}</span>
+          {% endif %}
+        </div>
+
+        {% if post_tags %}
+          <div class="post-tags">
+            {% for tag in post_tags %}
+              <a href="/blog/tags/{{ tag | slugify }}/" class="tag-pill">{{ tag }}</a>
+            {% endfor %}
+          </div>
+        {% endif %}
+
+        <div class="post-content">
+          {{ content | safe }}
+        </div>
+
+        <nav class="post-nav" aria-label="Post navigation">
+          {% set previousPost = collections.blog | getPreviousCollectionItem %}
+          {% set nextPost = collections.blog | getNextCollectionItem %}
+          {% if previousPost %}
+            <a href="{{ previousPost.url }}" class="post-nav-link post-nav-prev">
+              <span class="post-nav-label">&larr; Previous</span>
+              <span class="post-nav-title">{{ previousPost.data.title }}</span>
+            </a>
+          {% else %}
+            <span></span>
+          {% endif %}
+          {% if nextPost %}
+            <a href="{{ nextPost.url }}" class="post-nav-link post-nav-next">
+              <span class="post-nav-label">Next &rarr;</span>
+              <span class="post-nav-title">{{ nextPost.data.title }}</span>
+            </a>
+          {% else %}
+            <span></span>
+          {% endif %}
+        </nav>
+      </div>
+      <footer class="page-footer">
+        <p>&copy; 2026 Amateur Radio Club. All rights reserved.</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="/js/menu.js"></script>
+</body>
+</html>

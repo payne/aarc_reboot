@@ -8,7 +8,9 @@
       "WebFetch(domain:docs.google.com)",
       "WebFetch(domain:doc-08-ao-sheets.googleusercontent.com)",
       "Bash(npm start)",
-      "Bash(npx eleventy:*)"
+      "Bash(npx eleventy:*)",
+      "Bash(npm install:*)",
+      "Bash(DEBUG=Eleventy:Collections npx eleventy:*)"
     ]
   }
 }
