@@ -110,3 +110,31 @@ Session ID: `2687aa1f...`
 
 ---
 
+## Claude [2026-02-08 10:44:56]
+
+Everything is working. Here's a summary of what was implemented:
+
+**New files created:**
+- `src/_layouts/post.njk` — Blog post layout with date, author, tags, and prev/next navigation
+- `src/blog.njk` — Blog index page with pagination (5 posts/page) and RSS link
+- `src/tags.njk` — Tag filter pages at `/blog/tags/<tag>/`
+- `src/feed.njk` — Atom XML RSS feed at `/feed.xml`
+- `src/blog/blog.11tydata.js` — Directory data file setting layout, tags for all posts
+- `src/blog/2026-02-08-welcome.md` — Sample welcome post
+- `src/blog/2026-01-15-field-day-planning.md` — Sample Field Day post with multiple tags
+
+**Modified files:**
+- `.eleventy.js` — Added RSS plugin, blog collection, `dateFormat`/`excerpt`/`slugify` filters
+- `src/_layouts/base.njk` — Added "Blog" link to sidebar nav
+- `src/index.md` — Added Blog to Quick Links
+- `src/css/style.css` — Added blog card, tag pill, pagination, post navigation, and RSS link styles
+- `package.json` — Added `@11ty/eleventy-plugin-rss@1.2.0` (v2-compatible)
+
+**Build output:** 14 files written successfully, including tag pages for "Club News" and "Field Day".
+
+---
+
+# Session Ended [2026-02-08 10:45:02]
+
+---
+
