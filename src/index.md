@@ -1,11 +1,10 @@
 ---
 layout: base.njk
-title: Welcome
+title: Aksarben Amateur Radio Club (AARC) fan site
 ---
 
 {% include "next_meeting.njk" %}
 
-## Welcome to the Aksarben Amateur Radio Club (AARC) fan site
 
 This site is a supplement to [Ak-Sar-Ben Amateur Radio Club](https://www.aksarbenarc.org/home) official website.
 
@@ -33,7 +32,7 @@ This site is a supplement to [Ak-Sar-Ben Amateur Radio Club](https://www.aksarbe
 
 **{{ organizers.vicePresident.job }}**: {{ organizers.vicePresident.name }}, [{{ organizers.vicePresident.callsign }}](https://qrz.com/db/{{ organizers.vicePresident.callsign | downcase }})
 
-**{{ organizers.secretary.job }}**: {{ organizers.secretary.name }}, [{{ organizers.secretary.callsign }}](https://qrz.com/db/{{ organizers.secretary.callsign | downcase }})
+**{{ organizers.secretary.job }}**: {{ organizers.secretary.name }}, [{{ organizers.secretary.callsign }}](https://qrz.com/db/{{ organizers.secretary.callsign | downcase }}) email: <a href="mailto:Matt.N3PAY@gmail.com">Matt.N3PAY@gmail.com</a>
 
 **{{ organizers.treasurer.job }}**: {{ organizers.treasurer.name }}, [{{ organizers.treasurer.callsign }}](https://qrz.com/db/{{ organizers.treasurer.callsign | downcase }})
 

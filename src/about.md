@@ -4,6 +4,7 @@ title: About Us
 permalink: /about/
 ---
 
+### Email contact for this site is <a href="mailto:Matt.N3PAY@gmail.com">Matt.N3PAY@gmail.com</a>
 
 ### Club Board
 
@@ -22,7 +23,7 @@ permalink: /about/
 *{{ member.job }}*
 {% endfor %}
 
-### Club Committees
+### Club Committees -- Appointed by the president, [{{ organizers.president.callsign }}](https://qrz.com/db/{{ organizers.president.callsign | downcase }})
 
 | Committee | Members |
 |-----------|---------|
