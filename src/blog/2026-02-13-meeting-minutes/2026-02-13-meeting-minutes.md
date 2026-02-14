@@ -13,7 +13,7 @@ Meeting started at 7:01 pm by [Sean AD0GQ reading announcements](2026-02-13-in-m
 
 New in 2026, AARC has said the plan is to start the technical presentation at 7:30 PM sharp whenever possible.
 
-At 7:30 PM, Jim KX0U introduced the guest speaker - Mark [W5TSU](https://W5TSU.net).  Mark walked through his [Heremes-Lite](http://hermeslite.com/) transciever setup.
+At 7:30 PM, Jim KX0U introduced the guest speaker - Mark [W5TSU](http://W5TSU.net).  Mark walked through his [Heremes-Lite](http://hermeslite.com/) transciever setup.
 
 
 Meeting wrapped up about 8:40 pm.  Mary N0TRK commented there were 33 people on the sign up sheet.
