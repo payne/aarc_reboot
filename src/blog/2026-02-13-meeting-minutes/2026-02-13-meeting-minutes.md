@@ -9,7 +9,7 @@ post_tags:
   - Club Minutes
 ---
 
-Meeting started at 7:01 pm by [Sean AD0GQ reading announcements](2026-02-13-in-meeting-announcements).  Then, Sean encouraged people to eat snacks and buy lottery tickets from Pat K0CTU.   Tickets were drawn at approximately 7:25pm.
+Meeting started at 7:01 pm by [Sean AD0GQ reading announcements](2026-02-13-in-meeting-announcements).  New members KI6DPT, KF0VQM, KF0VIH, and KF0WIJ were inducted with Mary N0TRK's usual ceremony.  Then, Sean encouraged people to eat snacks and buy lottery tickets from Pat K0CTU.   Tickets were drawn at approximately 7:25pm.
 
 New in 2026, AARC has said the plan is to start the technical presentation at 7:30 PM sharp whenever possible.
 
