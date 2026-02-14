@@ -15,6 +15,11 @@ module.exports = function(eleventyConfig) {
 
   eleventyConfig.addPassthroughCopy("src/assets");
 
+  // Copy image files in blog post directories to output
+  eleventyConfig.addPassthroughCopy("src/blog/**/*.jpg");
+  eleventyConfig.addPassthroughCopy("src/blog/**/*.png");
+  eleventyConfig.addPassthroughCopy("src/blog/**/*.gif");
+
   // Blog collection sorted by date
   eleventyConfig.addCollection("blog", function(collectionApi) {
     return collectionApi.getFilteredByTag("blog").sort((a, b) => a.date - b.date);
