@@ -10,7 +10,11 @@
       "Bash(npm start)",
       "Bash(npx eleventy:*)",
       "Bash(npm install:*)",
-      "Bash(DEBUG=Eleventy:Collections npx eleventy:*)"
+      "Bash(DEBUG=Eleventy:Collections npx eleventy:*)",
+      "Bash(npx @11ty/eleventy:*)",
+      "Bash(git add:*)",
+      "Bash(git commit -m \"$\\(cat <<''EOF''\nFix blog post images not found by adding passthrough copy for image files\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git push:*)"
     ]
   }
 }
