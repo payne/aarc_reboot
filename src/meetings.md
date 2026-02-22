@@ -6,13 +6,6 @@ permalink: /meetings/
 
 {% include "next_meeting.njk" %}
 
-### Upcoming Meetings
-
-#### March 2026
-**Topic**: TBD
-**Presenter**: TBD
-
-
 ### Visitors Welcome
 
 All meetings are open to the public. Whether you're a licensed operator, studying for your license, or just curious about amateur radio, you're welcome to attend. No reservation required!
@@ -28,8 +21,12 @@ For questions about meetings, contact our Secretary, {{ organizers.secretary.nam
 
 ### Past Meetings
 
+#### February 2026
+**Topic**: Heremes Lite as a primary transciever
+**Presenter**: [Mark W5TSU](http://w5tsu.net/)
 
 #### January 2026
 **Topic**: The future
-**Presenter**: Matt N3PAY
+**Presenter**: [Matt N3PAY](https://N3PAY.net)
+
 
