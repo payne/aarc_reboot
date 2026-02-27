@@ -40,7 +40,14 @@ permalink: /about/
 
 ### Club Bylaws
 
+<ul>
+<li>
 AARC goverening document is <a href="/assets/2013_AARC_ByLaws.pdf" target="_blank" rel="noopener noreferrer">2013_AARC_ByLaws.pdf</a>
+</li>
+<li>
+<a href="https://claude.ai/share/cb2459f8-817d-492a-813d-fd458adcc5a6">Claude.ai answers "what must happen at the monthly meetings?"</a>
+</li>
+</ul>
 
 ### Site's Source Code
 
