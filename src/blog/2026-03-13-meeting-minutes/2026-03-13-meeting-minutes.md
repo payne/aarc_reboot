@@ -79,17 +79,19 @@ Jim KX0U made several points, including:
 1. People have until 3/31/2026 to pay dues in order to avoid missing a ham hum.
 2. New members, KF0WJZ and N0ATK, were inducted with Mary N0TRK's usual ceremony.
 
-#### Old business: None
+#### Old business: 
+
+No old business.
 
 #### New business
 
 Matt N3PAY was recognized by the president and moved: 
 
-> The Aksarben Amateur Radio Club authorize a gift for $200 to K0UNO, the amateur radio club, at UNO.
+> "The Aksarben Amateur Radio Club authorize a gift for $200 to K0UNO, the amateur radio club, at UNO."
 
-The motion passed with two members voting no.
+The motion passed with about 12 members voting yes and two members voting no.
 
 #### Meeting adjourned
 
-Meeting wrapped up about XXXXXXXXXX pm.  Mary N0TRK commented there were XXXXX people on the sign up sheet.
+Meeting wrapped up about 9:55 pm.  Mary N0TRK commented 27 people signed in on the attendance sheet.
 
