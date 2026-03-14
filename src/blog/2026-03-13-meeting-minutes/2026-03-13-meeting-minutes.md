@@ -9,8 +9,6 @@ post_tags:
   - Club Minutes
 ---
 
-## This DRAFT post is a work in progress (WIP)
-
 ### Social
 
 At 7:00 Sean AD0GQ started the meeting and announced that the business meeting will be at 8:30 pm, after the presentation.  Sean encouraged the club to mingle, snack, and buy lottery tickets from Pat K0CTU.
@@ -21,7 +19,7 @@ At 7:25 lottery winners were drawn.
 
 At 7:30 PM, Jim KX0U began his presentation about Using inexpensive 75 ohm coax (in more ways that most hams imagine possible).
 
-<img src="./1.jpg" alt="KX0U's leads a discusion of COAX" style="width: 80%; height: auto;">
+<img src="./1.jpg" alt="KX0U's leads a discussion of COAX" style="width: 80%; height: auto;">
 
 ### Business meeting
 
@@ -55,7 +53,7 @@ Jim KX0U made several points, including:
 
 1. He has been reaching out to people who are outside the group.  For example, the [February 2026 presentation from Mark W5TSU.](https://aksarbenarc.net/blog/2026-02-13-meeting-minutes/)
    * Mark has another presentation in mind involving Hack RF capturing most of the VHF band.
-   * Another gentelman has offered to do remote presentations.   We're looking into this.
+   * Another gentleman has offered to do remote presentations.   We're looking into this.
 2. We have the results of the [poll](https://aksarbenarc.groups.io/g/main/message/958) we did some time ago.  We're going to use that poll to help guide topics for upcoming technical programs.
 3. We have two different backup plans for times when the planned technical program does not happen.
 4. In April 2026 [Ham Radio Village](https://hamvillage.org/) will present the technical program entitled "Ham Radio Village bridges hacking with hams"
@@ -71,7 +69,7 @@ Jim KX0U made several points, including:
 #### SATERN -- Mary N0TRK
 1. Next SATERN meeting is 9:30am on 3/28/2026 at the [Salvation Army Emergency Disaster Services Building is at 10629 Burt Circle in Omaha.](https://www.google.com/maps/place/The+Salvation+Army+Western+Divisional+Headquarters/@41.266698,-96.080569,17z/data=!3m1!4b1!4m6!3m5!1s0x87938e14a2476c85:0x8f3e6860eea4465d!8m2!3d41.266698!4d-96.080569!16s%2Fg%2F11b6bq3nw2!5m1!1e4?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D) we welcome everybody to come.  Topics will include talking about the upcoming field day.
 
-#### Publications/Web Services Commitee: Brian WE0BEP
+#### Publications/Web Services Committee: Brian WE0BEP
 1. This month's issue is very short
 2. I'm always looking for ideas, if not a full article to publish.
 
@@ -95,7 +93,7 @@ Tim AB0S suggested donations for the University of Nebraska at Omaha (UNO) amate
 
 <img src="./donated_radio.jpg" alt="KI6DPT donated a UV-25X4 to the UNO ARC K0UNO" style="width: 80%; height: auto;">
 
-Matt N3PAY is extremely grateful to our club and cherishes the generosity of the people.
+Matt N3PAY is extremely grateful to our club and cherishes the generosity of people.
 
 #### Meeting adjourned
 
