@@ -87,9 +87,11 @@ No old business.
 
 Matt N3PAY was recognized by the president and moved: 
 
-> "The Aksarben Amateur Radio Club authorize a gift for $200 to K0UNO, the amateur radio club, at UNO."
+> "The Aksarben Amateur Radio Club authorize a gift for $200 to [K0UNO](https://www.qrz.com/db/K0UNO), the amateur radio club, at UNO."
 
 The motion passed with about 12 members voting yes and two members voting no.
+
+Tim AB0S suggested donations for the University of Nebraska at Omaha (UNO) amateur radio club K0UNO.  $$$$$ and a XXXX radio were collected.  Matt N3PAY has the donation and will pass it along to [K0UNO](https://www.qrz.com/db/K0UNO).
 
 #### Meeting adjourned
 
