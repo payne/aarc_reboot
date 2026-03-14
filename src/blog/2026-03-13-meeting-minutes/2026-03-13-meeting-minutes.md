@@ -13,13 +13,13 @@ post_tags:
 
 At 7:00, Sean AD0GQ started the meeting and announced that the business meeting will be at 8:30 pm, after the presentation.  Sean encouraged the club to mingle, snack, and buy lottery tickets from Pat K0CTU.
 
-At 7:25 lottery winners were drawn.
+At 7:25, lottery winners were drawn.
 
 ### Presentation & Discussion 
 
 At 7:30 PM, Jim KX0U began his presentation about "Using inexpensive 75 ohm coax (in more ways than most hams imagine possible)."
 
-<img src="./1.jpg" alt="KX0U's leads a discussion of COAX" style="width: 80%; height: auto;">
+<img src="./1.jpg" alt="KX0U leads a discussion of COAX" style="width: 80%; height: auto;">
 
 ### Business meeting
 
@@ -67,7 +67,7 @@ Jim KX0U made several points, including:
 1. "I don't know.  Because Greg didn't tell me anything."
 
 #### SATERN -- Mary N0TRK
-1. Next SATERN meeting is 9:30am on 3/28/2026 at the [Salvation Army Emergency Disaster Services Building is at 10629 Burt Circle in Omaha.](https://www.google.com/maps/place/The+Salvation+Army+Western+Divisional+Headquarters/@41.266698,-96.080569,17z/data=!3m1!4b1!4m6!3m5!1s0x87938e14a2476c85:0x8f3e6860eea4465d!8m2!3d41.266698!4d-96.080569!16s%2Fg%2F11b6bq3nw2!5m1!1e4?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D) We welcome everybody to come.  Topics include the upcoming field day.
+1. The next SATERN meeting is at 9:30 AM on 3/28/2026 at the [Salvation Army Emergency Disaster Services Building is at 10629 Burt Circle in Omaha.](https://www.google.com/maps/place/The+Salvation+Army+Western+Divisional+Headquarters/@41.266698,-96.080569,17z/data=!3m1!4b1!4m6!3m5!1s0x87938e14a2476c85:0x8f3e6860eea4465d!8m2!3d41.266698!4d-96.080569!16s%2Fg%2F11b6bq3nw2!5m1!1e4?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D) We welcome everybody to come.  Topics include the upcoming field day.
 
 #### Publications/Web Services Committee: Brian WE0BEP
 1. This month's issue is very short
@@ -89,7 +89,7 @@ Matt N3PAY was recognized by the president and moved:
 
 After discussion, the motion passed with about 12 members voting yes and two members voting no.
 
-Tim AB0S suggested donations for the University of Nebraska at Omaha (UNO) amateur radio club K0UNO.  $356.00 in cash was collected.  Richard KI6DPT donated a [UV-25X4 VHF/UHF Quad Band radio](https://baofengtech.com/product/uv-25x4/) Matt N3PAY has the donation and will pass it along to [K0UNO](https://www.qrz.com/db/K0UNO).
+Tim AB0S suggested collecting donations for the University of Nebraska at Omaha (UNO) amateur radio club K0UNO.  $356.00 in cash was collected.  Richard KI6DPT donated a [UV-25X4 VHF/UHF Quad Band radio](https://baofengtech.com/product/uv-25x4/). Matt N3PAY has the donation and will pass it along to [K0UNO](https://www.qrz.com/db/K0UNO).
 
 <img src="./donated_radio.jpg" alt="KI6DPT donated a UV-25X4 to the UNO ARC K0UNO" style="width: 80%; height: auto;">
 
