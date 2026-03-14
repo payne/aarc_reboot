@@ -11,7 +11,7 @@ This site is a supplement to [Ak-Sar-Ben Amateur Radio Club](https://www.aksarbe
 - **Monthly Meetings**: 
   * Meetings are open to the public and are held on the second Friday of most months at the [American Red Cross, 2912 S 80th Ave Omaha, NE](https://maps.app.goo.gl/Xe3JpAe12gfF9BQp8). Park and enter on the west side of the building.   
     * Meetings start at 7 pm.  
-    * Technical presentation and disussion starts at 7:30 pm.
+    * Technical presentation and discussion starts at 7:30 pm.
   * Board meetings are open to the public.  
     * 6 pm on the last Tuesday of each month 
     * 76th & Cass St. Hy-Vee in the Cafe 

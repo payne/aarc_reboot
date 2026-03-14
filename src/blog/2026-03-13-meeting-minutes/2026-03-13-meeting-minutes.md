@@ -93,7 +93,7 @@ Tim AB0S suggested donations for the University of Nebraska at Omaha (UNO) amate
 
 <img src="./donated_radio.jpg" alt="KI6DPT donated a UV-25X4 to the UNO ARC K0UNO" style="width: 80%; height: auto;">
 
-Matt N3PAY is extremely grateful to our club and cherishes the generosity of people.
+Matt N3PAY is extremely grateful to our club and cherishes the generosity of the donors.
 
 #### Meeting adjourned
 

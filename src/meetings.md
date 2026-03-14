@@ -22,7 +22,11 @@ For questions about meetings, contact our Secretary, {{ organizers.secretary.nam
 ### Past Meetings
 
 #### February 2026
-**Topic**: Heremes Lite as a primary transciever
+**Topic**: Using inexpensive 75 ohm coax (in more ways that most hams imagine possible) 
+**Presenter**: [Jim KX0U](https://www.qrz.com/db/KX0U)
+
+#### February 2026
+**Topic**: Heremes Lite as a primary transceiver
 **Presenter**: [Mark W5TSU](http://w5tsu.net/)
 
 #### January 2026
