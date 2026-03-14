@@ -45,10 +45,20 @@ The total of the numbers above is $53,782.67.
 
 #### President’s report
 
-
 Sean AD0GQ talks about the meeting format, conducts informal polls, and solicits comments from people at the meeting.
 
 This section of the meeting lasted about 41 minutes.
+
+#### Vice President's report
+
+Jim KX0U made several points, including:
+
+1. He has been reaching out to people who are outside the group.  For example, the [February 2026 presentation from Mark W5TSU.](https://aksarbenarc.net/blog/2026-02-13-meeting-minutes/)
+   * Mark has another presentation in mind involving Hack RF capturing most of the VHF band.
+   * Another gentelman has offered to do remote presentations.   We're looking into this.
+2. We have the results of the [poll](https://aksarbenarc.groups.io/g/main/message/958) we did some time ago.  We're going to use that poll to help guide topics for upcoming technical programs.
+3. We have two different backup plans for times when the planned technical program does not happen.
+4. In April 2026 [Ham Radio Village](https://hamvillage.org/) will present the technical program entitled "Ham Radio Village bridges hacking with hams"
 
 #### Membership committee
 
