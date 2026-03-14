@@ -60,9 +60,26 @@ Jim KX0U made several points, including:
 3. We have two different backup plans for times when the planned technical program does not happen.
 4. In April 2026 [Ham Radio Village](https://hamvillage.org/) will present the technical program entitled "Ham Radio Village bridges hacking with hams"
 
-#### Membership committee
+#### Pat K0CTU
+1. Corporate Cup April 19, 2026
+2. Track meet May 21, 22, 23, & 25, 2026
+3. Market to Market in late October
 
-New members  were inducted with Mary N0TRK's usual ceremony.
+#### ARES -- Jim W0JRN
+1. "I don't know.  Because Greg didn't tell me anything."
+
+#### SATERN -- Mary N0TRK
+1. Next meeting is 9:30am on 3/28/2026 at the [Salvation Army Emergency Disaster Services Building is at 10629 Burt Circle in Omaha.](https://www.google.com/maps/place/The+Salvation+Army+Western+Divisional+Headquarters/@41.266698,-96.080569,17z/data=!3m1!4b1!4m6!3m5!1s0x87938e14a2476c85:0x8f3e6860eea4465d!8m2!3d41.266698!4d-96.080569!16s%2Fg%2F11b6bq3nw2!5m1!1e4?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D) we welcome everybody to come.  Topics will include talking about the upcoming field day.
+
+#### Publications/Web Services Commitee: Brian WE0BEP
+1. This month's issue is very short
+2. I'm always looking for ideas, if not a full article to publish.
+
+#### Membership committee: Mary N0TRK
+1. People have until 3/31/2026 to pay dues in order to avoid missing a ham hum.
+2. New members, KF0WJZ and N0ATK, were inducted with Mary N0TRK's usual ceremony.
+
+#### Old business: None
 
 #### Meeting adjourned
 
