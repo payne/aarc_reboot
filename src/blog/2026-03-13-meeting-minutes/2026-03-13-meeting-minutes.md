@@ -25,7 +25,7 @@ At 7:30 PM, Jim KX0U began his presentation about Using inexpensive 75 ohm coax 
 
 ### Business meeting
 
-8:36 Sean AD0GQ calls a business meeting to order.  The meeting lasted approximately one hour and fourty minutes.  Sean AD0GQ controlled the agenda and flow of the meeting.
+8:36 Sean AD0GQ calls a business meeting to order.  The meeting lasted approximately one hour and twenty minutes.  Sean AD0GQ controlled the agenda and flow of the meeting.
 
 #### Secretary report 
 
@@ -63,13 +63,13 @@ Jim KX0U made several points, including:
 #### Pat K0CTU
 1. Corporate Cup April 19, 2026
 2. Track meet May 21, 22, 23, & 25, 2026
-3. Market to Market in late October
+3. Market to Market is in late October
 
 #### ARES -- Jim W0JRN
 1. "I don't know.  Because Greg didn't tell me anything."
 
 #### SATERN -- Mary N0TRK
-1. Next meeting is 9:30am on 3/28/2026 at the [Salvation Army Emergency Disaster Services Building is at 10629 Burt Circle in Omaha.](https://www.google.com/maps/place/The+Salvation+Army+Western+Divisional+Headquarters/@41.266698,-96.080569,17z/data=!3m1!4b1!4m6!3m5!1s0x87938e14a2476c85:0x8f3e6860eea4465d!8m2!3d41.266698!4d-96.080569!16s%2Fg%2F11b6bq3nw2!5m1!1e4?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D) we welcome everybody to come.  Topics will include talking about the upcoming field day.
+1. Next SATERN meeting is 9:30am on 3/28/2026 at the [Salvation Army Emergency Disaster Services Building is at 10629 Burt Circle in Omaha.](https://www.google.com/maps/place/The+Salvation+Army+Western+Divisional+Headquarters/@41.266698,-96.080569,17z/data=!3m1!4b1!4m6!3m5!1s0x87938e14a2476c85:0x8f3e6860eea4465d!8m2!3d41.266698!4d-96.080569!16s%2Fg%2F11b6bq3nw2!5m1!1e4?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D) we welcome everybody to come.  Topics will include talking about the upcoming field day.
 
 #### Publications/Web Services Commitee: Brian WE0BEP
 1. This month's issue is very short
@@ -89,9 +89,9 @@ Matt N3PAY was recognized by the president and moved:
 
 > "The Aksarben Amateur Radio Club authorize a gift for $200 to [K0UNO](https://www.qrz.com/db/K0UNO), the amateur radio club, at UNO."
 
-The motion passed with about 12 members voting yes and two members voting no.
+After discussion, the motion passed with about 12 members voting yes and two members voting no.
 
-Tim AB0S suggested donations for the University of Nebraska at Omaha (UNO) amateur radio club K0UNO.  $$$$$ and a XXXX radio were collected.  Matt N3PAY has the donation and will pass it along to [K0UNO](https://www.qrz.com/db/K0UNO).
+Tim AB0S suggested donations for the University of Nebraska at Omaha (UNO) amateur radio club K0UNO.  $$$$$ in cash and a XXXX radio were collected.  Matt N3PAY has the donation and will pass it along to [K0UNO](https://www.qrz.com/db/K0UNO).
 
 #### Meeting adjourned
 
