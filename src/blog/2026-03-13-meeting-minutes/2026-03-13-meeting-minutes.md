@@ -81,6 +81,14 @@ Jim KX0U made several points, including:
 
 #### Old business: None
 
+#### New business
+
+Matt N3PAY was recognized by the president and moved: 
+
+> The Aksarben Amateur Radio Club authorize a gift for $200 to K0UNO, the amateur radio club, at UNO.
+
+The motion passed with two members voting no.
+
 #### Meeting adjourned
 
 Meeting wrapped up about XXXXXXXXXX pm.  Mary N0TRK commented there were XXXXX people on the sign up sheet.
