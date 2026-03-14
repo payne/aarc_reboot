@@ -91,7 +91,7 @@ Matt N3PAY was recognized by the president and moved:
 
 After discussion, the motion passed with about 12 members voting yes and two members voting no.
 
-Tim AB0S suggested donations for the University of Nebraska at Omaha (UNO) amateur radio club K0UNO.  $$$$$ in cash and a XXXX radio were collected.  Matt N3PAY has the donation and will pass it along to [K0UNO](https://www.qrz.com/db/K0UNO).
+Tim AB0S suggested donations for the University of Nebraska at Omaha (UNO) amateur radio club K0UNO.  $356.00 in cash and a XXXX radio were collected.  Matt N3PAY has the donation and will pass it along to [K0UNO](https://www.qrz.com/db/K0UNO).
 
 #### Meeting adjourned
 
