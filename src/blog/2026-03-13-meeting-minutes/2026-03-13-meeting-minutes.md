@@ -17,20 +17,20 @@ At 7:25 lottery winners were drawn.
 
 ### Presentation & Discussion 
 
-At 7:30 PM, Jim KX0U began his presentation about Using inexpensive 75 ohm coax (in more ways that most hams imagine possible).
+At 7:30 PM, Jim KX0U began his presentation about Using inexpensive 75 ohm coax (in more ways than most hams imagine possible).
 
 <img src="./1.jpg" alt="KX0U's leads a discussion of COAX" style="width: 80%; height: auto;">
 
 ### Business meeting
 
-8:36 Sean AD0GQ calls a business meeting to order.  The meeting lasted approximately one hour and twenty minutes.  Sean AD0GQ controlled the agenda and flow of the meeting.
+8:36 Sean AD0GQ called a business meeting to order.  The meeting lasted approximately one hour and twenty minutes.  Sean AD0GQ controlled the agenda and flow of the meeting.
 
 #### Secretary report 
 
 Matt N3PAY commented that board meeting minutes have been approved in the traditional way.  [Board meeting minutes from 1/27/2026](https://aksarbenarc.net/blog/board-meeting-minutes-2026-01-27/) are online.  The [minutes for the February 24, 2026 board meeting are available online to view.](https://docs.google.com/document/d/17fb6AWob7_H-MBYZrRh_x2gyr7ySUUp-CTsBKfKYNBQ/edit?usp=sharing) Matt N3PAY plans to bring six printed copies to the board meeting on 3/31/2026 because the board seems to prefer reviewing minutes during board meetings.  Sean AD0GQ did comment, via email on 3/3/2026, that he "skimmed it and did not see anything askew."
 
-#### Treasure report 
-Sean AD0GQ reads the note Adam KD0MMG gave him.   
+#### Treasurer's report
+Sean AD0GQ read the note Adam KD0MMG gave him.   
 * $4675.52 Checking account 
 * $7235.09 Savings 
 * $6575.47 CD one
@@ -43,7 +43,7 @@ The total of the numbers above is $53,782.67.
 
 #### President’s report
 
-Sean AD0GQ talks about the meeting format, conducts informal polls, and solicits comments from people at the meeting.
+Sean AD0GQ talked about the meeting format, conducted informal polls, and solicited comments from people at the meeting.
 
 This section of the meeting lasted about 41 minutes.
 
@@ -67,7 +67,7 @@ Jim KX0U made several points, including:
 1. "I don't know.  Because Greg didn't tell me anything."
 
 #### SATERN -- Mary N0TRK
-1. Next SATERN meeting is 9:30am on 3/28/2026 at the [Salvation Army Emergency Disaster Services Building is at 10629 Burt Circle in Omaha.](https://www.google.com/maps/place/The+Salvation+Army+Western+Divisional+Headquarters/@41.266698,-96.080569,17z/data=!3m1!4b1!4m6!3m5!1s0x87938e14a2476c85:0x8f3e6860eea4465d!8m2!3d41.266698!4d-96.080569!16s%2Fg%2F11b6bq3nw2!5m1!1e4?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D) we welcome everybody to come.  Topics will include talking about the upcoming field day.
+1. Next SATERN meeting is 9:30am on 3/28/2026 at the [Salvation Army Emergency Disaster Services Building is at 10629 Burt Circle in Omaha.](https://www.google.com/maps/place/The+Salvation+Army+Western+Divisional+Headquarters/@41.266698,-96.080569,17z/data=!3m1!4b1!4m6!3m5!1s0x87938e14a2476c85:0x8f3e6860eea4465d!8m2!3d41.266698!4d-96.080569!16s%2Fg%2F11b6bq3nw2!5m1!1e4?entry=ttu&g_ep=EgoyMDI2MDMxMS4wIKXMDSoASAFQAw%3D%3D) We welcome everybody to come.  Topics included talking about the upcoming field day.
 
 #### Publications/Web Services Committee: Brian WE0BEP
 1. This month's issue is very short
