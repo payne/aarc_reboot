@@ -25,17 +25,36 @@ At 7:30 PM, Jim KX0U began his presentation about Using inexpensive 75 ohm coax 
 
 ### Business meeting
 
-8:36 Sean AD0GQ calls a business meeting to order.  The meeting lasted approximately one hour and fourty minutes.  Sean controlled the agenda and flow of the meeting.
+8:36 Sean AD0GQ calls a business meeting to order.  The meeting lasted approximately one hour and fourty minutes.  Sean AD0GQ controlled the agenda and flow of the meeting.
 
-#### Secretary report -- board meeting minutes are approved in the traditional way.
+#### Secretary report 
 
-#### Treasure report -- Sean reads the note Adam gave him.   We still have over $20k.
+Matt N3PAY commented that board meeting minutes have been approved in the traditional way.  [Board meeting minutes from 1/27/2026](https://aksarbenarc.net/blog/board-meeting-minutes-2026-01-27/) are online.  The [minutes for the February 24, 2026 board meeting are available online to view.](https://docs.google.com/document/d/17fb6AWob7_H-MBYZrRh_x2gyr7ySUUp-CTsBKfKYNBQ/edit?usp=sharing) Matt N3PAY plans to bring six printed copies to the board meeting on 3/31/2026 because the board seems to prefer reviewing minutes during board meetings.  Sean AD0GQ did comment, via email on 3/3/2026, that he "skimmed it and did not see anything askew."
 
-#### President’s report -- Sean says this may go a little long…. 
+#### Treasure report 
+Sean AD0GQ reads the note Adam KD0MMG gave him.   
+* $4675.52 Checking account 
+* $7235.09 Savings 
+* $6575.47 CD one
+* $6840.50 CD two
+* $25,326.13 Main
+* $3129.96 Repeater fund
 
-#### delta 40:35 Sean calls for VP Report
+The total of the numbers above is $53,782.67.  
+* **Secretary's note: perhaps the grand total of funds is $25,326.13 and there's not a main account with 25k.**
+
+#### President’s report
+
+
+Sean AD0GQ talks about the meeting format, conducts informal polls, and solicits comments from people at the meeting.
+
+This section of the meeting lasted about 41 minutes.
+
+#### Membership committee
 
 New members  were inducted with Mary N0TRK's usual ceremony.
+
+#### Meeting adjourned
 
 Meeting wrapped up about XXXXXXXXXX pm.  Mary N0TRK commented there were XXXXX people on the sign up sheet.
 
