@@ -231,6 +231,29 @@ body {
   font-size: 18px;
 }
 
+/* Blockquotes */
+.content blockquote {
+  margin: 20px 0;
+  padding: 15px 20px;
+  border-left: 4px solid var(--secondary-color);
+  background-color: var(--bg-color);
+  border-radius: 0 5px 5px 0;
+  font-style: italic;
+  color: var(--text-color);
+}
+
+.content blockquote p {
+  margin-bottom: 0;
+}
+
+.content blockquote p + p {
+  margin-top: 10px;
+}
+
+[data-theme="dark"] .content blockquote {
+  background-color: rgba(52, 152, 219, 0.1);
+}
+
 /* Content Tables */
 .content table {
   width: 100%;

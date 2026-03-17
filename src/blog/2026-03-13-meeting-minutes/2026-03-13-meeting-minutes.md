@@ -47,6 +47,12 @@ Sean AD0GQ talked about the meeting format, conducted informal polls, and solici
 
 This section of the meeting lasted about 41 minutes.
 
+Sean AD0GQ writes:
+
+> There was an overwhelming show of hands to return to the previous meeting format, so that will begin with the April 10, 2026 meeting,  Hopefully, the presentation can begin at 7:30 pm.  I plan to implement a visible 90 second timer for each report.  If we do not hit the 7:30 mark for the presentation, then in May, it will shorten to 60 seconds.
+
+> I will also announce this at the board meeting, send an email to membership, and submit a Prez Sez entry to Brian for the Ham Hum.
+
 #### Vice President's report
 
 Jim KX0U made several points, including:
