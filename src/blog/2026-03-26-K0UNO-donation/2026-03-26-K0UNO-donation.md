@@ -10,7 +10,7 @@ post_tags:
   - donation
 ---
 
-#### New business
+#### [New business from 3/13/2026](https://aksarbenarc.net/blog/2026-03-13-meeting-minutes/)
 
 Matt N3PAY was recognized by the president and moved: 
 
