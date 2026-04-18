@@ -21,6 +21,12 @@ Board meetings are on the last Tuesday of each month.
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://aksarbenarc.net/blog/2026-04-10-meeting-minutes/">10 April 2026</a></td>
+      <td>General</td>
+      <td>15 minute business meeting and program by HamVillage.org
+      <td>90 minutes</td>
+    </tr>
+    <tr>
       <td><a href="https://aksarbenarc.net/blog/2026-03-13-meeting-minutes/">13 March 2026</a></td>
       <td>General</td>
       <td>Coax presentation and business meeting. Sean AD0QG emailed "Attached document reviewed" on 3/16/2026</td>
