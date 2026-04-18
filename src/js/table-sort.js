@@ -4,6 +4,9 @@ document.addEventListener('DOMContentLoaded', function() {
 
   tables.forEach(function(table) {
     const headers = table.querySelectorAll('th');
+    let defaultSortHeader = null;
+    let defaultSortIndex = 0;
+    let defaultSortDir = 'asc';
 
     headers.forEach(function(header, index) {
       header.style.cursor = 'pointer';
@@ -13,7 +16,21 @@ document.addEventListener('DOMContentLoaded', function() {
       header.addEventListener('click', function() {
         sortTable(table, index, header);
       });
+
+      // Check for default sort
+      if (header.hasAttribute('data-sort-default')) {
+        defaultSortHeader = header;
+        defaultSortIndex = index;
+        defaultSortDir = header.getAttribute('data-sort-default') || 'asc';
+      }
     });
+
+    // Apply default sort if specified
+    if (defaultSortHeader) {
+      // Set initial state opposite so first sort goes to desired direction
+      defaultSortHeader.setAttribute('data-sort-dir', defaultSortDir === 'desc' ? 'asc' : 'desc');
+      sortTable(table, defaultSortIndex, defaultSortHeader);
+    }
   });
 
   function sortTable(table, columnIndex, clickedHeader) {

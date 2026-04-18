@@ -13,7 +13,7 @@ Board meetings are on the last Tuesday of each month.
 <table class="sortable">
   <thead>
     <tr>
-      <th>Meeting Date</th>
+      <th data-sort-default="desc">Meeting Date</th>
       <th>Meeting Type</th>
       <th>Meeting Comments</th>
       <th>Meeting Length</th>
@@ -42,7 +42,7 @@ Board meetings are on the last Tuesday of each month.
       <td><a href="https://docs.google.com/document/d/17fb6AWob7_H-MBYZrRh_x2gyr7ySUUp-CTsBKfKYNBQ/edit?usp=sharing">24 February 2026</a></td>
       <td>Board</td>
       <td>Published to the board on 3/2/2026. On 3/3/26 Sean AD0QG emailed "Thank you Matt I skimmed it and did not see anything askew."</td>
-      <td></td>
+      <td>49 minutes</td>
     </tr>
     <tr>
       <td><a href="https://docs.google.com/document/d/1j7t879AaULJmgT3dIzlhJBNH3hdYQkfVXGu9sqRpkb8/edit?usp=sharing">9 January 2026</a></td>
@@ -54,7 +54,7 @@ Board meetings are on the last Tuesday of each month.
       <td><a href="https://docs.google.com/document/d/1wrircvXY9YRQMhqobbbdCIX1es0b_Gf8wEXGDcJ0YkE/edit?usp=sharing">27 January 2026</a></td>
       <td>Board</td>
       <td>During the AARC Board meeting on 2/24/2026 Sean AD0QG and others voted to approve the minutes for the 27 January 2026 board meeting</td>
-      <td></td>
+      <td>92 minutes</td>
     </tr>
   </tbody>
 </table>
