@@ -1229,3 +1229,19 @@ body {
   .repeaters-table .location:before { content: "Location: "; }
   .repeaters-table .modes:before { content: "Modes: "; }
 }
+
+/* Sortable Table Styles */
+table.sortable th {
+  cursor: pointer;
+  user-select: none;
+  transition: background-color 0.2s ease;
+}
+
+table.sortable th:hover {
+  background-color: var(--secondary-color);
+}
+
+table.sortable th .sort-indicator {
+  font-size: 12px;
+  opacity: 0.8;
+}

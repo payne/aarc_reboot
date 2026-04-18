@@ -10,11 +10,53 @@ permalink: /secretary/
 General meetings are on the second Friday of each month.
 Board meetings are on the last Tuesday of each month.
 
-| Meeting Date | Meeting Type | Meeting Comments | Meeting Length |
-|--------------|--------------|------------------|----------------|
-| [13 March 2026](https://aksarbenarc.net/blog/2026-03-13-meeting-minutes/) | General | Coax presentation and business meeting. Sean AD0QG emailed "Attached document reviewed" on 3/16/2026 | 180 minutes |
-| [31 March 2026](https://docs.google.com/document/d/1vv0F8UcNqYyd49H_cIGTk4vhgNsENlM-X5Y0X5h0cuY/edit?usp=sharing) | Board | Emailed to board@aksarbenarc.groups.io on 2 April 2026 | 15 minutes |
-| [13 February 2026](https://aksarbenarc.net/blog/2026-02-13-meeting-minutes/) | General | Hermes-Lite presentation and no business meeting | 100 minutes |
-| [24 February 2026](https://docs.google.com/document/d/17fb6AWob7_H-MBYZrRh_x2gyr7ySUUp-CTsBKfKYNBQ/edit?usp=sharing) | Board | Published to the board on 3/2/2026. On 3/3/26 Sean AD0QG emailed "Thank you Matt I skimmed it and did not see anything askew." | |
-| [9 January 2026](https://docs.google.com/document/d/1j7t879AaULJmgT3dIzlhJBNH3hdYQkfVXGu9sqRpkb8/edit?usp=sharing) | General | Round robin discussion about the future direction of the club | 120 minutes |
-| [27 January 2026](https://docs.google.com/document/d/1wrircvXY9YRQMhqobbbdCIX1es0b_Gf8wEXGDcJ0YkE/edit?usp=sharing) | Board | During the AARC Board meeting on 2/24/2026 Sean AD0QG and others voted to approve the minutes for the 27 January 2026 board meeting | |
+<table class="sortable">
+  <thead>
+    <tr>
+      <th>Meeting Date</th>
+      <th>Meeting Type</th>
+      <th>Meeting Comments</th>
+      <th>Meeting Length</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><a href="https://aksarbenarc.net/blog/2026-03-13-meeting-minutes/">13 March 2026</a></td>
+      <td>General</td>
+      <td>Coax presentation and business meeting. Sean AD0QG emailed "Attached document reviewed" on 3/16/2026</td>
+      <td>180 minutes</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.google.com/document/d/1vv0F8UcNqYyd49H_cIGTk4vhgNsENlM-X5Y0X5h0cuY/edit?usp=sharing">31 March 2026</a></td>
+      <td>Board</td>
+      <td>Emailed to board@aksarbenarc.groups.io on 2 April 2026</td>
+      <td>15 minutes</td>
+    </tr>
+    <tr>
+      <td><a href="https://aksarbenarc.net/blog/2026-02-13-meeting-minutes/">13 February 2026</a></td>
+      <td>General</td>
+      <td>Hermes-Lite presentation and no business meeting</td>
+      <td>100 minutes</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.google.com/document/d/17fb6AWob7_H-MBYZrRh_x2gyr7ySUUp-CTsBKfKYNBQ/edit?usp=sharing">24 February 2026</a></td>
+      <td>Board</td>
+      <td>Published to the board on 3/2/2026. On 3/3/26 Sean AD0QG emailed "Thank you Matt I skimmed it and did not see anything askew."</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.google.com/document/d/1j7t879AaULJmgT3dIzlhJBNH3hdYQkfVXGu9sqRpkb8/edit?usp=sharing">9 January 2026</a></td>
+      <td>General</td>
+      <td>Round robin discussion about the future direction of the club</td>
+      <td>120 minutes</td>
+    </tr>
+    <tr>
+      <td><a href="https://docs.google.com/document/d/1wrircvXY9YRQMhqobbbdCIX1es0b_Gf8wEXGDcJ0YkE/edit?usp=sharing">27 January 2026</a></td>
+      <td>Board</td>
+      <td>During the AARC Board meeting on 2/24/2026 Sean AD0QG and others voted to approve the minutes for the 27 January 2026 board meeting</td>
+      <td></td>
+    </tr>
+  </tbody>
+</table>
+
+<script src="/js/table-sort.js"></script>
