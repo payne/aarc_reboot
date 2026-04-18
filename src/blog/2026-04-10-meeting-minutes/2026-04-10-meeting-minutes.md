@@ -21,16 +21,14 @@ At 7:03, Sean AD0GQ called a business meeting to order.  The business meeting la
 
 #### Secretary report 
 
+Matt N3PAY reported that all minutes are on the fan website AksarbenARC.net/s
+
 
 
 #### Treasurer's report
 
-* $4675.52 Checking account 
-* $7235.09 Savings 
-* $6575.47 CD one
-* $6840.50 CD two
-* $25,326.13 Main
-* $3129.96 Repeater fund
+
+
 
 #### President’s report
 
