@@ -14,7 +14,16 @@
       "Bash(npx @11ty/eleventy:*)",
       "Bash(git add:*)",
       "Bash(git commit -m \"$\\(cat <<''EOF''\nFix blog post images not found by adding passthrough copy for image files\n\nCo-Authored-By: Claude Opus 4.6 <noreply@anthropic.com>\nEOF\n\\)\")",
-      "Bash(git push:*)"
+      "Bash(git push:*)",
+      "Bash(git -C /Users/mpayne/git/aarc_reboot status)",
+      "Bash(git -C /Users/mpayne/git/aarc_reboot diff)",
+      "Bash(git -C /Users/mpayne/git/aarc_reboot log --oneline -5)",
+      "Bash(git -C /Users/mpayne/git/aarc_reboot add src/secretary.md)",
+      "Bash(git -C /Users/mpayne/git/aarc_reboot commit -m \"$\\(cat <<''EOF''\nReformat secretary page as a table with meeting details\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")",
+      "Bash(git -C /Users/mpayne/git/aarc_reboot diff --stat)",
+      "Bash(git -C /Users/mpayne/git/aarc_reboot log --oneline -3)",
+      "Bash(git -C /Users/mpayne/git/aarc_reboot add src/js/table-sort.js src/css/style.css src/secretary.md)",
+      "Bash(git -C /Users/mpayne/git/aarc_reboot commit -m \"$\\(cat <<''EOF''\nAdd sortable columns to secretary meeting table\n\nCo-Authored-By: Claude Opus 4.5 <noreply@anthropic.com>\nEOF\n\\)\")"
     ]
   }
 }
