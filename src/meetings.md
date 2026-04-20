@@ -6,6 +6,10 @@ permalink: /meetings/
 
 {% include "next_meeting.njk" %}
 
+### Upcoming Meetings
+
+<div id="upcoming-meetings-table"><p><em>Loading…</em></p></div>
+
 ### Visitors Welcome
 
 All meetings are open to the public. Whether you're a licensed operator, studying for your license, or just curious about amateur radio, you're welcome to attend. No reservation required!
@@ -21,16 +25,6 @@ For questions about meetings, contact our Secretary, {{ organizers.secretary.nam
 
 ### Past Meetings
 
-#### February 2026
-**Topic**: Using inexpensive 75 ohm coax (in more ways that most hams imagine possible) 
-**Presenter**: [Jim KX0U](https://www.qrz.com/db/KX0U)
+<div id="past-meetings-table"><p><em>Loading…</em></p></div>
 
-#### February 2026
-**Topic**: Heremes Lite as a primary transceiver
-**Presenter**: [Mark W5TSU](http://w5tsu.net/)
-
-#### January 2026
-**Topic**: The future
-**Presenter**: [Matt N3PAY](https://N3PAY.net)
-
-
+<script src="/js/meetings_tables.js"></script>

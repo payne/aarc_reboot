@@ -51,3 +51,25 @@
 - Site successfully rebuilt with watermark
 
 ---
+
+## 2026-04-20 (session 2)
+
+### Meetings page upcoming/past tables
+
+- Created `src/js/meetings_tables.js` — client-side script that fetches `/_data/meetings.json`, splits meetings into upcoming (>= today) and past (< today), and renders each as an HTML table into `#upcoming-meetings-table` and `#past-meetings-table` divs; past meetings are shown most-recent first
+- Updated `src/meetings.md` — replaced hardcoded past meeting entries with the two dynamic `<div>` placeholders and a `<script>` tag loading `meetings_tables.js`; both tables update automatically based on the browser's current date with no rebuild required
+
+---
+
+## 2026-04-20
+
+### Dynamic Next Meeting Display
+
+- Converted `src/_data/next_meeting.json` (single object) to `src/_data/meetings.json` (array of meeting objects)
+- Each meeting uses an ISO date string (`"date": "2026-04-10"`) for reliable date comparison
+- Created `src/_data/next_meeting.js` — Eleventy JS data file that reads `meetings.json` at build time, sorts by date, picks the first meeting on or after today (falls back to last meeting), and returns a formatted object so existing templates work unchanged
+- Added `src/js/next_meeting.js` — client-side script that fetches `/_data/meetings.json` in the browser, recalculates the next meeting based on the current date, and updates the DOM; no rebuild required when meetings.json changes
+- Updated `src/_includes/next_meeting.njk` to keep server-rendered fallback content (no flash) and load the client-side script
+- Two meetings now in `meetings.json`: April 10 (Ham Radio Village) and May 8, 2026 (Outreach / Dudley KD0NMD)
+
+---

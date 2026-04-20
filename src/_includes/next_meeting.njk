@@ -1,4 +1,4 @@
-<div class="next-meeting">
+<div class="next-meeting" id="next-meeting">
   <h3>Next AARC Meeting: {{ next_meeting.date }}</h3>
   {% if next_meeting.topic != "" %}
   <p><strong>Topic:</strong> {{ next_meeting.topic }}{% if next_meeting.presenter != "" %} — <strong>Presenter:</strong> {{ next_meeting.presenter }}{% endif %}</p>
@@ -9,3 +9,4 @@
     <li style="margin: 0; padding: 0;"><strong>Location:</strong> {{ next_meeting.location }}</li>
   </ul>
 </div>
+<script src="/js/next_meeting.js"></script>
