@@ -52,6 +52,15 @@
 
 ---
 
+## 2026-04-20 (session 3)
+
+### Meetings page section reorder
+
+- Moved "Visitors Welcome" to the top of the page (before the next meeting box)
+- Moved "Special Meetings" to the bottom of the page (after the past meetings table)
+
+---
+
 ## 2026-04-20 (session 2)
 
 ### Meetings page upcoming/past tables
