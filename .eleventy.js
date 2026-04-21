@@ -51,7 +51,6 @@ module.exports = function(eleventyConfig) {
   });
 
   return {
-    pathPrefix: "/aarc_reboot/",
     dir: {
       input: "src",
       output: "_site",

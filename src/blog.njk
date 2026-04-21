@@ -11,7 +11,7 @@ permalink: "blog/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber
 
 <div class="blog-header">
   <p>News, technical articles, and updates from the Aksarben Amateur Radio Club.</p>
-  <a href="{{ '/feed.xml' | url }}" class="rss-link" aria-label="RSS Feed">RSS Feed</a>
+  <a href="/feed.xml" class="rss-link" aria-label="RSS Feed">RSS Feed</a>
 </div>
 
 <div class="blog-list">
@@ -22,7 +22,7 @@ permalink: "blog/{% if pagination.pageNumber > 0 %}page/{{ pagination.pageNumber
       {% if post.data.post_tags %}
         <div class="blog-card-tags">
           {% for tag in post.data.post_tags %}
-            <a href="{{ ('/blog/tags/' + (tag | slugify) + '/') | url }}" class="tag-pill">{{ tag }}</a>
+            <a href="/blog/tags/{{ tag | slugify }}/" class="tag-pill">{{ tag }}</a>
           {% endfor %}
         </div>
       {% endif %}
