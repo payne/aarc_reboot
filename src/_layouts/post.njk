@@ -4,8 +4,8 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{{ title }} - AARC Blog</title>
-  <link rel="stylesheet" href="/css/style.css">
-  <link rel="alternate" type="application/atom+xml" title="AARC Blog Feed" href="/feed.xml">
+  <link rel="stylesheet" href="{{ '/css/style.css' | url }}">
+  <link rel="alternate" type="application/atom+xml" title="AARC Blog Feed" href="{{ '/feed.xml' | url }}">
 </head>
 <body>
   <div class="container">
@@ -27,14 +27,14 @@
         <h2>AARC Menu</h2>
       </div>
       <ul class="nav-menu">
-        <li><a href="/">Home</a></li>
-        <li><a href="/blog/">Blog</a></li>
-        <li><a href="/meetings/">Meetings</a></li>
-        <li><a href="/about/">About Us</a></li>
-        <li><a href="/hamfests/">Area Ham-Fests</a></li>
-        <li><a href="/nets/">Area NETs</a></li>
-        <li><a href="/repeaters/">Area Repeaters</a></li>
-        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="{{ '/' | url }}">Home</a></li>
+        <li><a href="{{ '/blog/' | url }}">Blog</a></li>
+        <li><a href="{{ '/meetings/' | url }}">Meetings</a></li>
+        <li><a href="{{ '/about/' | url }}">About Us</a></li>
+        <li><a href="{{ '/hamfests/' | url }}">Area Ham-Fests</a></li>
+        <li><a href="{{ '/nets/' | url }}">Area NETs</a></li>
+        <li><a href="{{ '/repeaters/' | url }}">Area Repeaters</a></li>
+        <li><a href="{{ '/calendar/' | url }}">Calendar</a></li>
       </ul>
     </nav>
 
@@ -57,7 +57,7 @@
         {% if post_tags %}
           <div class="post-tags">
             {% for tag in post_tags %}
-              <a href="/blog/tags/{{ tag | slugify }}/" class="tag-pill">{{ tag }}</a>
+              <a href="{{ ('/blog/tags/' + (tag | slugify) + '/') | url }}" class="tag-pill">{{ tag }}</a>
             {% endfor %}
           </div>
         {% endif %}
@@ -93,6 +93,6 @@
     </main>
   </div>
 
-  <script src="/js/menu.js"></script>
+  <script src="{{ '/js/menu.js' | url }}"></script>
 </body>
 </html>

@@ -13,7 +13,7 @@ eleventyComputed:
   title: "Posts tagged: {{ tag }}"
 ---
 
-<p><a href="/blog/">&larr; Back to all posts</a></p>
+<p><a href="{{ '/blog/' | url }}">&larr; Back to all posts</a></p>
 
 <div class="blog-list">
   {% set tagPosts = collections[tag] | reverse %}
@@ -24,7 +24,7 @@ eleventyComputed:
       {% if post.data.post_tags %}
         <div class="blog-card-tags">
           {% for t in post.data.post_tags %}
-            <a href="/blog/tags/{{ t | slugify }}/" class="tag-pill">{{ t }}</a>
+            <a href="{{ ('/blog/tags/' + (t | slugify) + '/') | url }}" class="tag-pill">{{ t }}</a>
           {% endfor %}
         </div>
       {% endif %}
