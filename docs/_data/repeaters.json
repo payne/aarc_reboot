@@ -1,0 +1,42 @@
+{
+  "title": "Omaha Metro Area Repeaters",
+  "repeaters": [
+    {
+      "output_freq": "146.94",
+      "input_freq": "146.34",
+      "offset": "-0.600",
+      "uplink_tone": "131.8",
+      "downlink_tone": "",
+      "callsign": "K0USA",
+      "location": "Omaha - KETV",
+      "county": "Douglas",
+      "state": "Nebraska",
+      "modes": "FM",
+      "digital_access": ""
+    },
+    {
+      "output_freq": "147.39",
+      "input_freq": "147.99",
+      "offset": "+0.600",
+      "uplink_tone": "131.8",
+      "downlink_tone": "",
+      "callsign": "W0WYV",
+      "location": "Bellevue",
+      "state": "Nebraska",
+      "modes": "FM"
+    },
+    {
+      "output_freq": "224.7",
+      "input_freq": "223.1",
+      "offset": "-",
+      "uplink_tone": "100",
+      "downlink_tone": "100",
+      "callsign": "AL0R",
+      "location": "Omaha",
+      "county": "Douglas",
+      "state": "Nebraska",
+      "modes": "FM",
+      "digital_access": ""
+    }
+  ]
+}

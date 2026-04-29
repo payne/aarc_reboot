@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AARC Fansite Area NETs</title>
+  <script>
+    // Redirect from aksarbenarc.net to aksarbenarc.org preserving the path
+    if (window.location.hostname.indexOf('aksarbenarc.net') !== -1) {
+      window.location.replace('https://www.aksarbenarc.org' + window.location.pathname + window.location.search + window.location.hash);
+    }
+  </script>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- Hamburger Button -->
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <!-- Theme Toggle Button -->
+    <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
+      <span id="theme-icon">🌙</span>
+    </button>
+
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar">
+      <div class="sidebar-header">
+        <h2>AARC Menu</h2>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="/">Home</a></li>
+        <li><a href="/blog/">Blog</a></li>
+        <li><a href="/meetings/">Meetings</a></li>
+        <li><a href="/about/">About Us</a></li>
+        <li><a href="/secretary/">Secretary</a></li>
+        <li><a href="/hamfests/">Area Ham-Fests</a></li>
+        <li><a href="/nets/">Area NETs</a></li>
+        <li><a href="/repeaters/">Area Repeaters</a></li>
+        <li><a href="/calendar/">Calendar</a></li>
+      </ul>
+    </nav>
+
+    <!-- Overlay for mobile -->
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Main Content -->
+    <main class="main-content">
+      <header class="page-header">
+        <h1>Area NETs</h1>
+      </header>
+      <div class="content">
+        <script src="/js/nets.js"></script>
+<h2>Area Amateur Radio NETs</h2>
+<p>NETs (network operations) are organized on-air gatherings where amateur radio operators check in, practice communications, and share information. Below are some of the regular NETs in our area.</p>
+<h3>Weekly NET Schedule</h3>
+<div id="nets-container">
+  <p class="loading">Loading nets schedule...</p>
+</div>
+<hr>
+<h3>Submit an Event</h3>
+<p>Know of a NET we should list?  Contact our Secretary, Matt Payne (<a href="https://qrz.com/db/n3pay">N3PAY</a>), at matt.n3pay@gmail.com</p>
+<hr>
+<p>For comprehensive NET listings, visit:</p>
+<ul>
+<li><a href="www.netlogger.org">www.netlogger.org</a></li>
+<li><a href="www.arrl.org/public-service">www.arrl.org/public-service</a></li>
+</ul>
+<hr>
+<p><em>Get on the air and join a NET today!</em></p>
+
+      </div>
+    </main>
+  </div>
+
+  <script src="/js/menu.js"></script>
+</body>
+</html>
