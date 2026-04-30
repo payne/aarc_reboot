@@ -63,3 +63,16 @@ When adding links in templates (`.njk` files), use the `url` filter:
 ```
 
 Links in markdown files are automatically rewritten by the HTML transform.
+
+## Client-Side Fetch Requests
+
+JavaScript files that fetch data need to detect the base path at runtime:
+
+```javascript
+const basePath = window.location.pathname.startsWith("/aarc_reboot/") ? "/aarc_reboot" : "";
+fetch(basePath + "/_data/meetings.json");
+```
+
+Files using this pattern:
+- `src/js/meetings_tables.js`
+- `src/js/next_meeting.js`

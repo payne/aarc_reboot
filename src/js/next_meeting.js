@@ -2,9 +2,12 @@
   const container = document.getElementById("next-meeting");
   if (!container) return;
 
+  // Detect base path for GitHub Pages vs root deployment
+  const basePath = window.location.pathname.startsWith("/aarc_reboot/") ? "/aarc_reboot" : "";
+
   let meetings;
   try {
-    const res = await fetch("/_data/meetings.json");
+    const res = await fetch(basePath + "/_data/meetings.json");
     meetings = await res.json();
   } catch (e) {
     // Leave the server-rendered fallback in place

@@ -3,9 +3,12 @@
   const pastEl = document.getElementById("past-meetings-table");
   if (!upcomingEl && !pastEl) return;
 
+  // Detect base path for GitHub Pages vs root deployment
+  const basePath = window.location.pathname.startsWith("/aarc_reboot/") ? "/aarc_reboot" : "";
+
   let meetings;
   try {
-    const res = await fetch("/_data/meetings.json");
+    const res = await fetch(basePath + "/_data/meetings.json");
     meetings = await res.json();
   } catch (e) {
     return;
