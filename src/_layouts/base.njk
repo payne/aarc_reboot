@@ -6,8 +6,10 @@
   <title>AARC Fansite {{ title }}</title>
   <script>
     // Redirect from aksarbenarc.net to aksarbenarc.org preserving the path
+    if (false) {
     if (window.location.hostname.toLowerCase().indexOf('aksarbenarc.net') !== -1) {
       window.location.replace('https://www.aksarbenarc.org' + window.location.pathname + window.location.search + window.location.hash);
+    }
     }
   </script>
   <link rel="stylesheet" href="/css/style.css">
