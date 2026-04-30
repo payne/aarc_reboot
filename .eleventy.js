@@ -1,8 +1,38 @@
 const pluginRss = require("@11ty/eleventy-plugin-rss");
 
+// Parse --pathprefix from command line arguments
+function getPathPrefix() {
+  const args = process.argv;
+  for (let i = 0; i < args.length; i++) {
+    if (args[i] === '--pathprefix' && args[i + 1]) {
+      return args[i + 1];
+    }
+    if (args[i].startsWith('--pathprefix=')) {
+      return args[i].split('=')[1];
+    }
+  }
+  return '/';
+}
+
+const pathPrefix = getPathPrefix();
+
 module.exports = function(eleventyConfig) {
   // Register RSS plugin
   eleventyConfig.addPlugin(pluginRss);
+
+  // URL filter that respects pathPrefix for both root-relative and relative URLs
+  eleventyConfig.addFilter("url", function(url) {
+    if (!url || url.startsWith("http://") || url.startsWith("https://") || url.startsWith("//")) {
+      return url;
+    }
+    // Handle root-relative URLs (starting with /)
+    if (url.startsWith("/")) {
+      // Remove trailing slash from prefix if present, then add URL
+      const prefix = pathPrefix.endsWith("/") ? pathPrefix.slice(0, -1) : pathPrefix;
+      return prefix + url;
+    }
+    return url;
+  });
 
   // Copy CSS to output
   eleventyConfig.addPassthroughCopy("src/css");
@@ -50,7 +80,22 @@ module.exports = function(eleventyConfig) {
     return str.toLowerCase().replace(/\s+/g, "-").replace(/[^\w-]/g, "");
   });
 
+  // Transform to rewrite root-relative URLs in HTML output (for markdown content)
+  if (pathPrefix !== '/') {
+    const prefix = pathPrefix.endsWith("/") ? pathPrefix.slice(0, -1) : pathPrefix;
+    const escapedPrefix = prefix.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    eleventyConfig.addTransform("pathprefix", function(content, outputPath) {
+      if (outputPath && outputPath.endsWith(".html")) {
+        // Rewrite href="/..." and src="/..." but skip if already prefixed or external
+        const pattern = new RegExp(`(href|src)="/(?!${escapedPrefix.slice(1)})(?!/)`, 'g');
+        return content.replace(pattern, `$1="${prefix}/`);
+      }
+      return content;
+    });
+  }
+
   return {
+    pathPrefix: pathPrefix,
     dir: {
       input: "src",
       output: "_site",

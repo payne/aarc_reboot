@@ -12,7 +12,7 @@
     }
     }
   </script>
-  <link rel="stylesheet" href="/css/style.css">
+  <link rel="stylesheet" href="{{ '/css/style.css' | url }}">
 </head>
 <body>
   <div class="container">
@@ -34,15 +34,15 @@
         <h2>AARC Menu</h2>
       </div>
       <ul class="nav-menu">
-        <li><a href="/">Home</a></li>
-        <li><a href="/blog/">Blog</a></li>
-        <li><a href="/meetings/">Meetings</a></li>
-        <li><a href="/about/">About Us</a></li>
-        <li><a href="/secretary/">Secretary</a></li>
-        <li><a href="/hamfests/">Area Ham-Fests</a></li>
-        <li><a href="/nets/">Area NETs</a></li>
-        <li><a href="/repeaters/">Area Repeaters</a></li>
-        <li><a href="/calendar/">Calendar</a></li>
+        <li><a href="{{ '/' | url }}">Home</a></li>
+        <li><a href="{{ '/blog/' | url }}">Blog</a></li>
+        <li><a href="{{ '/meetings/' | url }}">Meetings</a></li>
+        <li><a href="{{ '/about/' | url }}">About Us</a></li>
+        <li><a href="{{ '/secretary/' | url }}">Secretary</a></li>
+        <li><a href="{{ '/hamfests/' | url }}">Area Ham-Fests</a></li>
+        <li><a href="{{ '/nets/' | url }}">Area NETs</a></li>
+        <li><a href="{{ '/repeaters/' | url }}">Area Repeaters</a></li>
+        <li><a href="{{ '/calendar/' | url }}">Calendar</a></li>
       </ul>
     </nav>
 
@@ -60,6 +60,6 @@
     </main>
   </div>
 
-  <script src="/js/menu.js"></script>
+  <script src="{{ '/js/menu.js' | url }}"></script>
 </body>
 </html>
