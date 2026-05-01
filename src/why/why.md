@@ -10,7 +10,11 @@ permalink: /why/
 
 1. Helps members easily find out about upcoming meetings.
 1. Helps members easily read meeting minutes
+1. Easy for current club secretary to maintain and update meeting information and minutes.  All information is stored in text files in a [git repository](https://github.com/payne/aarc_reboot).  No need to learn how to use a CMS or database.
+1. Easy to [centralize information about the club and its meetings](https://github.com/payne/aarc_reboot/tree/main/src/_data) and then repeat it in other places on the site.
+   1. As of 2026-04-30 the call signs on https://www.aksarbenarc.org/home/index.php/club-contacts are for people who are no longer serving in those roles.  
 
+#### Scarey things about the official site
 
 [PHP 7.4 and Joomla 3.9.24](https://aksarbenarc.groups.io/g/board/topic/php_7_4_and_joomla_3_9_24/118930081)
 
