@@ -1,6 +1,6 @@
 ---
 layout: base.njk
-title: Meetings
+title: Why?
 permalink: /why/
 ---
 
