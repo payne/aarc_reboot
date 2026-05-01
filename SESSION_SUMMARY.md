@@ -281,3 +281,54 @@ User reported: "I know there are nets on Monday, Sunday and other days. Yet, the
 ## Summary
 
 This session successfully transformed the AARC website from static content to a dynamic, data-driven site with modern features including dark mode, sortable tables, and integration with external data sources (Google Calendar, GitHub, Google Sheets). All data is now centrally managed through JSON files, making updates easy and reducing the chance of inconsistencies across pages.
+
+---
+
+# Session: May 1, 2026
+
+---
+
+## Prompt 1: Enable Interaction Logging
+
+**User Request:**
+> Remember, log all of our interactions to a markdown file in this folder.
+
+**Response Summary:**
+- Confirmed logging will continue in `SESSION_SUMMARY.md`
+- Each interaction will be documented with the user request and response summary
+- This file serves as a running log of all development sessions
+
+---
+
+## Prompt 2: Create Dead Link Checker
+
+**User Request:**
+> Create a python command line utility to check https://aksarbenarc.net/ for dead links. Also produce a markdown file, links.md, of all the links in the website.
+
+**Response Summary:**
+- Created `check_links.py` - a Python CLI tool that:
+  - Crawls the website starting from the homepage
+  - Extracts all links (anchor tags, images, scripts, stylesheets)
+  - Checks each unique link for accessibility
+  - Reports dead links with status codes or error messages
+  - Generates `links.md` with comprehensive link report
+- Created Python virtual environment (`venv/`) with `requests` dependency
+- Generated `links.md` containing:
+  - Summary: 48 internal links, 56 external links, 16 resource links, 40 pages crawled
+  - Dead links table with status codes
+  - Categorized lists of internal, external, and resource links
+  - Links organized by source page
+
+**Dead Links Found:**
+- Several FCC/ARRL government sites timing out
+- QRZ.com rate-limiting (429 errors) - these links are likely fine
+- Cloudflare email protection URLs (404) - expected behavior for obfuscated emails
+- `http://www.bellevuearc.org/` - connection error
+- `http://outlook.net` - connection error
+- `https://www.aksarbenarc.net/s` - broken internal link
+
+**Usage:**
+```bash
+source venv/bin/activate
+python check_links.py [--timeout SECONDS] [--output FILE] [--url URL]
+```
