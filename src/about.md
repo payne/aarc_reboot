@@ -11,8 +11,8 @@ permalink: /about/
 **{{ organizers.president.job }}**: {{ organizers.president.name }}, [{{ organizers.president.callsign }}](https://qrz.com/db/{{ organizers.president.callsign | downcase }})
 
 Two rules unique to Sean AD0QG's presidency:
-1. Only the President can schedule meetings, including location, and method.
-2. Only the President can set the agenda for ANY meeting.
+1. "Only the President can schedule meetings, including location, and method."
+2. "Only the President can set the agenda for ANY meeting."
 
 **{{ organizers.vicePresident.job }}**: {{ organizers.vicePresident.name }}, [{{ organizers.vicePresident.callsign }}](https://qrz.com/db/{{ organizers.vicePresident.callsign | downcase }})
 
