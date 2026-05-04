@@ -6,6 +6,9 @@ permalink: /why/
 
 ### Why this site exists? and other imagined FAQs
 
+In December 2025, Matt N3PAY wrote: 
+> "I want to serve the Aksarben Amateur Radio Club (AARC) as club secretary during 2026 & 2027. My pledge is to make it easy for any member to find out what is going on in our club."
+
 #### This site exists because it is useful.
 
 1. Helps members easily find out about upcoming [meetings](/meetings).
