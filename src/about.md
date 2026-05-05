@@ -46,8 +46,12 @@ Two rules unique to Sean AD0QG's presidency:
 
 <ul>
 <li>
-AARC goverening document is <a href="/assets/2013_AARC_ByLaws.pdf" target="_blank" rel="noopener noreferrer">2013_AARC_ByLaws.pdf</a>
-</li>
+AARC goverening document is
+<a href="/assets/AARC_Bylaws_2012_Restored.pdf" target="_blank" rel="noopener noreferrer">AARC_Bylaws_2012_Restored.pdf</a>
+  <ul>The older and incomplete version of this document is: <a href="/assets/2013_AARC_ByLaws.pdf" target="_blank" rel="noopener noreferrer">2013_AARC_ByLaws.pdf</a>
+  <li>Summary: <a href="/assets/AARC_Bylaws_2012_Restored.pdf" target="_blank" rel="noopener noreferrer">AARC_Bylaws_2012_Restored.pdf</a> was voted upon and passed, but a few parts were lost.  Thankfully, ham hums newsletters remember and 
+<a href="https://aksarbenarc.groups.io/g/board/topic/bylaws_research/119043594">N0TRK reconstructed things</a>.  Thanks Mary!</li>
+  </ul>
 <li>
 <a href="https://claude.ai/share/cb2459f8-817d-492a-813d-fd458adcc5a6">Claude.ai answers "what must happen at the monthly meetings?"</a>
 </li>
