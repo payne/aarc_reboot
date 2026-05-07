@@ -3,7 +3,10 @@ title: What's club money earmarked for?
 date: 2026-05-06
 author: N3PAY
 tags:
-  - HAM-HUM
+  - PRE-HAM-HUM
+  - ARTICLE
+post_tags:
+  - PRE-HAM-HUM
   - ARTICLE
 ---
 

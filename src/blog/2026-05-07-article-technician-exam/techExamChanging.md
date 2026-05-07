@@ -3,7 +3,10 @@ title: Technician Exam Changes 1 July 2026
 date: 2026-05-07
 author: KC0WIH
 tags:
-  - HAM-HUM
+  - PRE-HAM-HUM
+  - ARTICLE
+post_tags:
+  - PRE-HAM-HUM
   - ARTICLE
 ---
 
