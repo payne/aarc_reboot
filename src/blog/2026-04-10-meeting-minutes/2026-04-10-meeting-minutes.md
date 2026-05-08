@@ -52,7 +52,8 @@ Continuing to look for presentation material.  K5JKA is willing to talk about an
 
 ### Events -- Pat K0CTU
 1. Corporate Cup April 19, 2026
-2. Track meet May 21, 22, 23, & 25, 2026
+2. The dates for the Nebraska State High School Track Meet are May 20 - 23. Wednesday through Saturday.  
+> Originally recorded in error: ~~Track meet May 21, 22, 23, & 25, 2026~~
 3. Market to Market is in late October
 
 ### ARES -- Greg KC0VTO
