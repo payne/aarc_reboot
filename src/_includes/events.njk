@@ -1,0 +1,59 @@
+<div class="upcoming-events" id="upcoming-events">
+  <h3>Upcoming Events</h3>
+  <ul id="events-list">
+    <li data-event-date="2026-04-18">
+      <strong>SATERN Planning Meeting</strong> — Saturday, April 18, 2026 at 9:30 AM<br>
+      <em>Location:</em> Salvation Army Emergency Disaster Services Building, 10629 Burt Circle, Omaha<br>
+      <em>Details:</em> Planning for Field Day at Irvington and Dayton preparation
+    </li>
+    <li data-event-date="2026-04-19">
+      <strong>Corporate Cup</strong> — Sunday, April 19, 2026<br>
+      <em>Details:</em> Sports event requiring ham radio support
+    </li>
+    <li data-event-date="2026-04-28">
+      <strong>ARES Training</strong> — Tuesday, April 28, 2026<br>
+      <em>Details:</em> Storm season training with radio call practice and report-making exercises
+    </li>
+    <li data-event-date="2026-05-02">
+      <strong>ARES Watch Point Exercise</strong> — Saturday, May 2, 2026<br>
+      <em>Details:</em> Field deployment to various watch points
+    </li>
+    <li data-event-date="2026-05-09">
+      <strong>VE License Testing</strong> — Saturday, May 9, 2026<br>
+      <em>Location:</em> Salvation Army Emergency Disaster Services Building, 10629 Burt Circle, Omaha<br>
+      <em>Details:</em> Amateur radio license examination session
+    </li>
+    <li data-event-date="2026-05-09">
+      <strong>Lincoln Hamfest</strong> — Saturday, May 9, 2026<br>
+      <em>Location:</em> Sandhills Global Event Center
+    </li>
+    <li data-event-date="2026-05-23">
+      <strong>Nebraska State High School Track Meet</strong> — May 20-23, 2026 (Wednesday-Saturday)<br>
+      <em>Details:</em> Ham radio support needed
+    </li>
+    <li data-event-date="2026-10-31">
+      <strong>Market to Market</strong> — Late October 2026<br>
+      <em>Details:</em> Annual relay event
+    </li>
+  </ul>
+  <p id="no-events-message" style="display: none;"><em>No upcoming events scheduled.</em></p>
+</div>
+<script>
+(function() {
+  var today = new Date();
+  today.setHours(0, 0, 0, 0);
+  var events = document.querySelectorAll('#events-list li[data-event-date]');
+  var visibleCount = 0;
+  events.forEach(function(event) {
+    var eventDate = new Date(event.getAttribute('data-event-date') + 'T23:59:59');
+    if (eventDate < today) {
+      event.style.display = 'none';
+    } else {
+      visibleCount++;
+    }
+  });
+  if (visibleCount === 0) {
+    document.getElementById('no-events-message').style.display = 'block';
+  }
+})();
+</script>
