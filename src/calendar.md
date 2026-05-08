@@ -4,6 +4,8 @@ title: Calendar
 permalink: /calendar/
 ---
 
+{% include "events.njk" %}
+
 {% include "next_meeting.njk" %}
 
 
