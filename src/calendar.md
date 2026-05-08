@@ -8,7 +8,6 @@ permalink: /calendar/
 
 {% include "next_meeting.njk" %}
 
-
 ## Upcoming in Person Ham Exams
 
 * 5/9/2026  1pm  at Salvation Army Emergency Disaster Services Building
