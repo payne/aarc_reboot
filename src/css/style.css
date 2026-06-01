@@ -1245,3 +1245,94 @@ table.sortable th .sort-indicator {
   font-size: 12px;
   opacity: 0.8;
 }
+
+/* Site Banner Styles */
+.site-banner {
+  position: fixed;
+  top: 100px;
+  left: 0;
+  right: 0;
+  z-index: 995;
+  background-color: var(--secondary-color);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 10px 60px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.site-banner.banner-hidden {
+  transform: translateY(-100%);
+  opacity: 0;
+}
+
+.banner-content {
+  flex: 1;
+  overflow: hidden;
+  margin-right: 15px;
+}
+
+.banner-text {
+  display: block;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+}
+
+.banner-close {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 24px;
+  cursor: pointer;
+  padding: 0 5px;
+  line-height: 1;
+  opacity: 0.8;
+  transition: opacity 0.2s ease, transform 0.2s ease;
+  flex-shrink: 0;
+}
+
+.banner-close:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+/* Adjust main content padding when banner is present */
+body:has(.site-banner:not(.banner-hidden)) .main-content {
+  padding-top: 220px;
+}
+
+@media (min-width: 768px) {
+  body:has(.site-banner:not(.banner-hidden)) .main-content {
+    padding-top: 240px;
+  }
+}
+
+/* Mobile adjustments for banner */
+@media (max-width: 768px) {
+  .site-banner {
+    padding: 10px 50px 10px 15px;
+  }
+
+  .banner-text {
+    font-size: 14px;
+  }
+
+  .banner-close {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+  }
+
+  .banner-close:hover {
+    transform: translateY(-50%) scale(1.1);
+  }
+}
+
+/* Dark mode banner */
+[data-theme="dark"] .site-banner {
+  background-color: #2980b9;
+}

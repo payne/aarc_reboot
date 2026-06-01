@@ -40,6 +40,9 @@ module.exports = function(eleventyConfig) {
   // Copy JavaScript to output
   eleventyConfig.addPassthroughCopy("src/js");
 
+  // Copy banner.json to output root
+  eleventyConfig.addPassthroughCopy({ "src/banner.json": "banner.json" });
+
   // Copy data files to output
   eleventyConfig.addPassthroughCopy("src/_data");
 
