@@ -150,7 +150,7 @@ Andrew is deeply involved in scouting.  HAM radio there too.  IC 7300 waterfall 
 “Complexity over curiosity"
 
 HAM radio can be complex to visualize.   How to give folks a good experience in three minutes.  15 at most.    
-Going for guiness world record for most exams.  173 tests in a day from Dayton in the 1980s is the number they hope to best.
+Going for guinness world record for most exams.  173 tests in a day from Dayton in the 1980s is the number they hope to best.
 
 How to explain a fox hunt to a hacker?   A badge that is a fox is a way to start.  Because there’s a badge life culture.  Volunteers were tracked by tape measure yagis to track them.   This was very popular.    Also have some stationary foxes.   The people walking with a fox badge is hard mode.
 
