@@ -21,6 +21,12 @@ Board meetings are on the last Tuesday of each month.
   </thead>
   <tbody>
     <tr>
+      <td><a href="https://docs.google.com/document/d/13hvtlctTknnfXYX1LSNqVDtHF7b0Sgy7z1pNBNh2XWw/edit?usp=sharing">26 May 2026</a></td>
+      <td>Board</td>
+      <td>Emailed to board@aksarbenarc.groups.io on 7 June 2026</td>
+      <td>35 minutes</td>
+    </tr>
+    <tr>
       <td><a href="https://aksarbenarc.net/blog/2026-05-08-meeting-minutes/">8 May 2026</a></td>
       <td>General</td>
       <td>25 minute business meeting and program by KD0NMD
