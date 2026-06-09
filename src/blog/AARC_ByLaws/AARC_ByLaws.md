@@ -11,6 +11,7 @@ tags:
 Tonight Mary N0TRK published the AARC 2012 restored by laws to groups.io.  The PDF file is the same one on this site.
 
 
+<img src="groupsIO.png" alt="Description" style="width: 100vw; height: auto;" />
 
 
 
@@ -23,4 +24,7 @@ mpayne@penguin:~/git/aarc_reboot/src/assets$ sha1sum /mnt/chromeos/MyFiles/Downl
 13e5768449c2c28e269c69af53dc92186e30846e  AARC_Bylaws_2012_Restored.pdf
 mpayne@penguin:~/git/aarc_reboot/src/assets$ 
 ```
+
+
+
 
