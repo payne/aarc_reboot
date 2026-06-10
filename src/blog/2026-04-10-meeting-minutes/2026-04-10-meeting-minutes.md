@@ -22,7 +22,7 @@ Matt N3PAY reported that all minutes are on the fan website [AksarbenARC.net/s](
 
 ### Treasurer's report
 
-
+{% if buildConfig.showMoneyDetails %}
 | Account | Starting Balance | Ending Balance |
 |---------|-----------------|-----------------|
 | Main Checking | $4,725.52 | $4,747.71 |
@@ -39,8 +39,11 @@ Matt N3PAY reported that all minutes are on the fan website [AksarbenARC.net/s](
 **Repeater Accounts:**
 - Repeater Checking: $1,989.82 (no change)
 - Repeater CD: $1,139.91 to $1,139.96
+{% else %}
+*Financial details are not published on this site.*
+{% endif %}
 
-### President’s report
+### President's report
 
 Experiment last year and some of this year about changing the meeting format.  People did not like it.  Back to the old way.  The tail end of the meeting is the meeting’s presentation & technical discussion.
 

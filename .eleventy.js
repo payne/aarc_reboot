@@ -1,4 +1,5 @@
 const pluginRss = require("@11ty/eleventy-plugin-rss");
+const buildConfig = require("./src/_data/buildConfig.js");
 
 // Parse --pathprefix from command line arguments
 function getPathPrefix() {
@@ -57,8 +58,17 @@ module.exports = function(eleventyConfig) {
   eleventyConfig.addPassthroughCopy("src/why/**/*.png");
 
   // Blog collection sorted by date
+  // Excludes money articles when showMoneyDetails is false
   eleventyConfig.addCollection("blog", function(collectionApi) {
-    return collectionApi.getFilteredByTag("blog").sort((a, b) => a.date - b.date);
+    return collectionApi.getFilteredByTag("blog")
+      .filter(item => {
+        // Exclude money articles when showMoneyDetails is false
+        if (!buildConfig.showMoneyDetails && item.data.moneyArticle) {
+          return false;
+        }
+        return true;
+      })
+      .sort((a, b) => a.date - b.date);
   });
 
   // Date formatting filter (uses UTC to match Eleventy's date handling)

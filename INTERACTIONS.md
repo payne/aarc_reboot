@@ -82,3 +82,56 @@
 - Two meetings now in `meetings.json`: April 10 (Ham Radio Village) and May 8, 2026 (Outreach / Dudley KD0NMD)
 
 ---
+
+## 2026-06-10
+
+### showMoneyDetails Build Flag
+
+Added a build-time flag to control whether financial details are included in the generated site. This addresses the suggestion from AE0EG (discussed in the 5/8/2026 meeting minutes) to phase out finances on the website.
+
+#### Configuration
+
+The flag is set in `src/_data/buildConfig.js`:
+```javascript
+module.exports = {
+  showMoneyDetails: false  // Set to true to include financial details
+};
+```
+
+#### Files Created
+
+1. **`src/_data/buildConfig.js`** — Build configuration with `showMoneyDetails: false`
+2. **`src/blog/2026-05-07-money1/2026-05-07-money1.11tydata.js`** — Directory data file that uses computed permalink to exclude money articles from build
+
+#### Files Modified
+
+1. **`.eleventy.js`**
+   - Added import for `buildConfig`
+   - Modified blog collection filter to exclude articles with `moneyArticle: true` when `showMoneyDetails` is false
+
+2. **`src/blog/2026-04-10-meeting-minutes/2026-04-10-meeting-minutes.md`**
+   - Wrapped Treasurer's report in `{% if buildConfig.showMoneyDetails %}` conditional
+   - Shows "*Financial details are not published on this site.*" when hidden
+
+3. **`src/blog/2026-03-13-meeting-minutes/2026-03-13-meeting-minutes.md`**
+   - Wrapped Treasurer's report and donation amounts in conditionals
+
+4. **`src/blog/2026-03-26-K0UNO-donation/2026-03-26-K0UNO-donation.md`**
+   - Wrapped specific dollar amounts in conditional
+   - Equipment donation story remains visible
+
+5. **`src/blog/2026-05-07-money1/Earmarks.md`**
+   - Added `moneyArticle: true` to frontmatter
+   - Article completely excluded from build when `showMoneyDetails` is false
+
+#### Behavior Summary
+
+When `showMoneyDetails: false`:
+- Treasurer's reports show placeholder text
+- Specific dollar amounts hidden in donation articles
+- Articles marked `moneyArticle: true` are excluded from output and blog listings
+- Non-financial content remains visible
+
+To re-enable: set `showMoneyDetails: true` in `src/_data/buildConfig.js` and rebuild.
+
+---

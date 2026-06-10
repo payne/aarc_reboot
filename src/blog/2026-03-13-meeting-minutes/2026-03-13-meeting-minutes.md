@@ -30,18 +30,23 @@ At 8:36, Sean AD0GQ called a business meeting to order.  The meeting lasted appr
 Matt N3PAY commented that the board meeting minutes were approved in the traditional way.  [Board meeting minutes from 1/27/2026](https://aksarbenarc.net/blog/board-meeting-minutes-2026-01-27/) are online.  The [minutes for the February 24, 2026 board meeting are available online to view.](https://docs.google.com/document/d/17fb6AWob7_H-MBYZrRh_x2gyr7ySUUp-CTsBKfKYNBQ/edit?usp=sharing) Matt N3PAY plans to bring six printed copies to the board meeting on 3/31/2026 because the board seems to prefer reviewing minutes during board meetings.  Sean AD0GQ did comment, via email on 3/3/2026, that he "skimmed it and did not see anything askew."
 
 #### Treasurer's report
-Sean AD0GQ read the note Adam KD0MMG gave him.   
-* $4675.52 Checking account 
-* $7235.09 Savings 
+
+{% if buildConfig.showMoneyDetails %}
+Sean AD0GQ read the note Adam KD0MMG gave him.
+* $4675.52 Checking account
+* $7235.09 Savings
 * $6575.47 CD one
 * $6840.50 CD two
 * $25,326.13 Main
 * $3129.96 Repeater fund
 
-The total of the numbers above is $53,782.67.  
+The total of the numbers above is $53,782.67.
 * **Secretary's note: perhaps the grand total of funds is $25,326.13 and there's not a main account with 25k.**
+{% else %}
+*Financial details are not published on this site.*
+{% endif %}
 
-#### President’s report
+#### President's report
 
 Sean AD0GQ talked about the meeting format, conducted informal polls, and solicited comments from people at the meeting.
 
@@ -89,13 +94,17 @@ No old business.
 
 #### New business
 
-Matt N3PAY was recognized by the president and moved: 
+Matt N3PAY was recognized by the president and moved to authorize a gift to [K0UNO](https://www.qrz.com/db/K0UNO), the amateur radio club at UNO.
 
+{% if buildConfig.showMoneyDetails %}
 > "The Aksarben Amateur Radio Club authorize a gift for $200 to [K0UNO](https://www.qrz.com/db/K0UNO), the amateur radio club, at UNO."
 
 After discussion, the motion passed with about 12 members voting yes and two members voting no.
 
 Tim AB0S suggested collecting donations for the University of Nebraska at Omaha (UNO) amateur radio club K0UNO.  $356.00 in cash was collected.  Richard KI6DPT donated a [UV-25X4 VHF/UHF Quad Band radio](https://baofengtech.com/product/uv-25x4/). Matt N3PAY has the donation and will pass it along to [K0UNO](https://www.qrz.com/db/K0UNO).
+{% else %}
+After discussion, the motion passed. Tim AB0S suggested collecting additional donations. Richard KI6DPT donated a [UV-25X4 VHF/UHF Quad Band radio](https://baofengtech.com/product/uv-25x4/). Matt N3PAY has the donation and will pass it along to [K0UNO](https://www.qrz.com/db/K0UNO).
+{% endif %}
 
 <img src="./donated_radio.jpg" alt="KI6DPT donated a UV-25X4 to the UNO ARC K0UNO" style="width: 80%; height: auto;">
 
