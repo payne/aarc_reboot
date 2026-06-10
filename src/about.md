@@ -4,8 +4,6 @@ title: About Us
 permalink: /about/
 ---
 
-### Email contact for this site is <a href="mailto:Matt.N3PAY@gmail.com">Matt.N3PAY@gmail.com</a>
-
 ### Club Board
 
 **{{ organizers.president.job }}**: {{ organizers.president.name }}, [{{ organizers.president.callsign }}](https://qrz.com/db/{{ organizers.president.callsign | downcase }})
