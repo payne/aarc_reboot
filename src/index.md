@@ -3,8 +3,6 @@ layout: base.njk
 title: Aksarben Amateur Radio Club (AARC) fan site
 ---
 
-
-
 This site is a supplement to [Ak-Sar-Ben Amateur Radio Club](https://www.aksarbenarc.org/home) official website.
 
 {% include "next_meeting.njk" %}
